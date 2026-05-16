@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seek Applicants Insights</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            width: 320px;
+            background: #fff;
+            color: #1a1a1a;
+        }
+        .hero {
+            height: 120px;
+            background: linear-gradient(135deg, #1E407C 0%, #2563a8 50%, #3b82f6 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 20px;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            background: linear-gradient(to top, rgba(0,0,0,0.2), transparent);
+        }
+        .hero-icon {
+            width: 80px;
+            height: 80px;
+        }
+        .hero-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .content {
+            padding: 20px 24px 24px;
+        }
+        .title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+        .badge {
+            width: 20px;
+            height: 20px;
+            background: #1E407C;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 11px;
+        }
+        .description {
+            font-size: 13px;
+            color: #6b7280;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .stats {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        .stat {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #374151;
+        }
+        .stat-icon {
+            width: 16px;
+            height: 16px;
+            opacity: 0.6;
+        }
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .status-dot.active {
+            background: #22c55e;
+            box-shadow: 0 0 6px #22c55e;
+        }
+        .status-dot.inactive {
+            background: #eab308;
+        }
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: #1E407C;
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background: #1a3668;
+        }
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+            margin-top: 8px;
+        }
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+        .disclaimer-footer {
+            margin-top: 12px;
+            font-size: 11px;
+            line-height: 1.4;
+            color: #6b7280;
+            text-align: center;
+        }
+        .disclaimer-footer a {
+            color: #6b7280;
+            text-decoration: underline;
+        }
+        .disclaimer-footer a:hover {
+            color: #374151;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-icon">
+            <img src="icons/icon.svg" alt="Seek">
+        </div>
+    </div>
+    <div class="content">
+        <div class="title-row">
+            <span class="title">Seek Applicants Insights</span>
+            <span class="badge">&#x2713;</span>
+        </div>
+        <p class="description">Surfaces applicant counts Seek already sends to your browser — shown next to volume labels on listings.</p>
+        <div class="stats">
+            <div class="stat">
+                <span class="status-dot" id="status-dot"></span>
+                <span id="status-text">Checking...</span>
+            </div>
+            <div class="stat">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+                <span id="version-text">v1.1.0</span>
+            </div>
+        </div>
+        <button class="btn" id="open-seek-btn">
+            Open Seek
+        </button>
+        <button class="btn btn-secondary" id="troubleshoot-btn">
+            Troubleshooting
+        </button>
+        <p class="disclaimer-footer">
+            Unofficial · learning project · not affiliated with SEEK<br>
+            <a id="disclaimer-link" href="#" target="_blank" rel="noopener noreferrer">Disclaimer</a>
+        </p>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
