@@ -8,7 +8,7 @@ A Chrome extension that reveals the exact number of applicants on Seek job listi
 
 ## Distribution
 
-This extension is distributed **through this GitHub repository only** (clone the repo and use **Load unpacked** in Chrome or Edge). It is **not** published on the Chrome Web Store. Install only from sources you trust; Seek may change their site at any time and break compatibility without notice.
+This extension is distributed **through this GitHub repository only** ([download the ZIP](https://github.com/ma593y/seek-applicants-insights/archive/refs/heads/main.zip) or clone the repo, then use **Load unpacked** in Chrome or Edge). See [INSTALL.md](INSTALL.md) for full setup steps. It is **not** published on the Chrome Web Store. Install only from sources you trust; Seek may change their site at any time and break compatibility without notice.
 
 ## The Problem
 
@@ -31,24 +31,41 @@ No extra network requests. No scraping. Just surfacing data your browser already
 
 ## Installation
 
+### Quick install (Windows, Mac, or Linux)
+
+No Git or terminal required.
+
+1. **Download** the project as a ZIP: [Download ZIP](https://github.com/ma593y/seek-applicants-insights/archive/refs/heads/main.zip) (or on GitHub: **Code** → **Download ZIP**)
+2. **Unzip** the file (Windows: right-click → **Extract All**; Mac: double-click the ZIP; Linux: extract in your file manager)
+3. **Load in your browser** using the Chrome or Edge steps below
+
+**Important:** When you click **Load unpacked**, select the unzipped folder that **directly contains** `manifest.json` (often named `seek-applicants-insights-main`), not your Downloads folder or a parent folder.
+
+Developer mode is required for extensions installed outside the Chrome Web Store — that is expected for this project.
+
+**Full guide:** Step-by-step instructions for every OS, folder checks, updates, and uninstall: **[INSTALL.md](INSTALL.md)**
+
+### Chrome
+
+1. Open `chrome://extensions/`
+2. Enable **Developer mode** (toggle in the top right)
+3. Click **Load unpacked**
+4. Select the folder that contains `manifest.json`
+
+### Edge
+
+1. Open `edge://extensions/`
+2. Enable **Developer mode** (toggle in the bottom left)
+3. Click **Load unpacked**
+4. Select the folder that contains `manifest.json`
+
+### Optional: install with Git
+
 ```bash
 git clone https://github.com/ma593y/seek-applicants-insights.git
 ```
 
-### Chrome
-
-1. Clone or download this repository (see above)
-2. Open Chrome and navigate to `chrome://extensions/`
-3. Enable **Developer mode** (toggle in the top right)
-4. Click **Load unpacked**
-5. Select the **cloned repository folder** (the directory that contains `manifest.json`)
-
-### Edge
-
-1. Open Edge and navigate to `edge://extensions/`
-2. Enable **Developer mode** (toggle in the bottom left)
-3. Click **Load unpacked**
-4. Select the **cloned repository folder** (the directory that contains `manifest.json`)
+Then **Load unpacked** and select the cloned folder (the one that contains `manifest.json`).
 
 ## Usage
 
@@ -96,7 +113,7 @@ Full disclaimer: [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Technical Details
 
-For architecture, data flow, design decisions, and debugging guidance, see [TECHNICAL.md](TECHNICAL.md).
+For installation on Windows, Mac, and Linux, see [INSTALL.md](INSTALL.md). For architecture, data flow, design decisions, and debugging guidance, see [TECHNICAL.md](TECHNICAL.md).
 
 ## License
 
